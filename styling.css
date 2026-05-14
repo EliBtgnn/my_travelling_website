@@ -1,0 +1,171 @@
+<style>
+
+    html, body{
+        background-color: white;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+
+    main{
+        flex: 1;
+    }
+
+    header{
+        background-color: black;
+        background-repeat: no-repeat;
+        display: block;
+        color: white;
+        background-image: url("images/trees3square.jpg");
+        background-size: 100%;
+        text-align: center;
+        background-position: center;
+        padding: 20px 40px 10px 50px;
+        height: 600px;
+    }
+
+    /*RESPONSIVE RULES*/
+    @media screed and() {
+
+    }
+
+    figure{
+        margin: auto;
+    }
+
+    figcaption{
+        margin-top: 15px;
+    }
+
+    h1{
+        margin-left: 50px;
+    }
+
+    header .logo a {
+        background-image: url("images/logo.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        display: inline-block;
+        width: 80px;
+        height: 80px;
+        top: -30px;
+        text-indent: -9999px;
+        vertical-align: middle;
+        position: relative;
+    }
+
+    .homefigures{
+        background: white;
+        color: grey;        
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+    }
+
+    figure.fountain3 img{
+        width: 200px;
+        height: 200px;
+        border-radius: 5%;
+        box-shadow: black 10px 10px 30px;
+    }
+
+    figure.fire3 img{
+        width: 200px;
+        height: 200px;
+        border-radius: 5%;
+        box-shadow: black 10px 10px 30px;
+    }
+
+    figure.mesquare img{
+        width: 200px;
+        height: 200px;
+        border-radius: 5%;
+        box-shadow: black 10px 10px 30px;
+    }
+
+    nav a{
+        font-family: 'Courier New', Courier, monospace;
+        text-decoration: none;
+        font-size: 1.5em;
+        color: rgb(184, 215, 184);
+        margin-top: 50px;
+        display: inline-block;
+        vertical-align: middle;
+        text-shadow: black 5px 5px 10px;
+    }
+
+    nav ul{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    p{
+        font-size: larger;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .textbox1{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        background-color: none;
+        gap: 40px;
+        width: 80%;
+        margin: 0 auto;
+        text-align: left;        
+    }
+
+    .textbox1 img{
+        width: 250px;
+        height: auto;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .textbox1 p{
+        flex: 1;
+        line-height: 1.6;
+    }
+
+    .textbox1.reverse{
+        flex-direction: row-reverse;
+    }
+
+    li{
+        display: inline-block;
+        margin-right: 20px;
+    }
+
+    section{
+        background-color: white;
+        color: black;
+        min-height: 400px;
+    }
+
+    .headtitle{
+        text-align: center;
+        margin-top: 200px;
+        color: rgb(64, 87, 64);
+        text-shadow: black 5px 5px 50px;
+        font-size: 3em;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    footer{
+        background-color: black;
+        color: white;
+        padding: 20px 10px;
+        text-align: center;
+        margin-top: auto;
+    }
+
+
+
+
+</style>
